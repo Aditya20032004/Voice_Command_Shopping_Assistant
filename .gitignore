@@ -39,3 +39,6 @@ chunks.json
 
 # Logs
 *.log
+
+.env.local
+.env.local.example
