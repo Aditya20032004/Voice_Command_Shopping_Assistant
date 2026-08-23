@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.env
+*.so
+
+# AI / ML
+*.bin
+*.pt
+*.pth
+faiss_index/
+.cache/
+.huggingface/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+.nuxt/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+faiss.index
+chunks.json
+
+# Logs
+*.log

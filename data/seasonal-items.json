@@ -1,0 +1,400 @@
+[
+  {
+    "name": "Mango",
+    "category": "produce",
+    "months": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "note": "peak season",
+    "stock": 1
+  },
+  {
+    "name": "Banana",
+    "category": "produce",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "year-round staple",
+    "stock": 12
+  },
+  {
+    "name": "Apple",
+    "category": "produce",
+    "months": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "note": "best late summer to fall",
+    "stock": 3
+  },
+  {
+    "name": "Orange",
+    "category": "produce",
+    "months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "note": "winter citrus",
+    "stock": 0
+  },
+  {
+    "name": "Strawberry",
+    "category": "produce",
+    "months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "spring favorite",
+    "stock": 2
+  },
+  {
+    "name": "Grapes",
+    "category": "produce",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "note": "late summer harvest",
+    "stock": 4
+  },
+  {
+    "name": "Tomato",
+    "category": "produce",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "note": "summer produce",
+    "stock": 5
+  },
+  {
+    "name": "Cucumber",
+    "category": "produce",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "note": "warm-weather crop",
+    "stock": 3
+  },
+  {
+    "name": "Carrot",
+    "category": "produce",
+    "months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "note": "cool-season vegetable",
+    "stock": 8
+  },
+  {
+    "name": "Spinach",
+    "category": "produce",
+    "months": [
+      2,
+      3,
+      4,
+      10,
+      11
+    ],
+    "note": "cool-season greens",
+    "stock": 2
+  },
+  {
+    "name": "Potato",
+    "category": "produce",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "note": "main harvest season",
+    "stock": 7
+  },
+  {
+    "name": "Broccoli",
+    "category": "produce",
+    "months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "note": "best in cooler months",
+    "stock": 1
+  },
+  {
+    "name": "Milk",
+    "category": "dairy",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "everyday essential",
+    "stock": 6
+  },
+  {
+    "name": "Yogurt",
+    "category": "dairy",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "fridge staple",
+    "stock": 3
+  },
+  {
+    "name": "Cheese",
+    "category": "dairy",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "year-round staple",
+    "stock": 4
+  },
+  {
+    "name": "Butter",
+    "category": "dairy",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "baking and cooking staple",
+    "stock": 2
+  },
+  {
+    "name": "Bread",
+    "category": "pantry",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "daily staple",
+    "stock": 10
+  },
+  {
+    "name": "Rice",
+    "category": "pantry",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "pantry essential",
+    "stock": 12
+  },
+  {
+    "name": "Pasta",
+    "category": "pantry",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "quick dinner staple",
+    "stock": 8
+  },
+  {
+    "name": "Oats",
+    "category": "pantry",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "breakfast staple",
+    "stock": 6
+  },
+  {
+    "name": "Chips",
+    "category": "snacks",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "easy grab-and-go snack",
+    "stock": 5
+  },
+  {
+    "name": "Nuts",
+    "category": "snacks",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "protein-rich snack",
+    "stock": 2
+  },
+  {
+    "name": "Coffee",
+    "category": "beverages",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "year-round beverage",
+    "stock": 7
+  },
+  {
+    "name": "Tea",
+    "category": "beverages",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "daily beverage",
+    "stock": 6
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "vc_fycj2uim": [],
+  "vc_774fh7it": [],
+  "vc_ba6dmebt": [
+    {
+      "name": "toothpaste",
+      "quantity": 2,
+      "category": "household",
+      "note": null
+    }
+  ],
+  "vc_zlrd281b": [
+    {
+      "name": "toothpaste",
+      "quantity": 2,
+      "category": "other",
+      "note": null
+    }
+  ]
+}
